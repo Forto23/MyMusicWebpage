@@ -1,0 +1,14 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Home page";
+}
+
+<div class="text-center">
+    <h1 class="green-text" id="myTitle" onmouseover="changeColor()" onmouseout="resetColor()">My Favorite Song</h1>
+
+    <!-- Embed YouTube video -->
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/k4V3Mo61fJM"
+            title="YouTube video player" frameborder="0" allowfullscreen></iframe>
+</div>
+
